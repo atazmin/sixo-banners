@@ -1,5 +1,23 @@
 export const data2026 = [
   {
+    name: "Display HTML (Evergreen) - Profit Payout 2027 - Arkansas - 11-29",
+    dir: "/26/display-html-evergreen-profit-payout-2027-arkansas-11-29/",
+    download:
+      "/26/display-html-evergreen-profit-payout-2027-arkansas-11-29/Archive.zip",
+  },
+  {
+    name: "Display HTML (Evergreen) - Profit Payout 2027 - California - 11-29",
+    dir: "/26/display-html-evergreen-profit-payout-2027-california-11-29/",
+    download:
+      "/26/display-html-evergreen-profit-payout-2027-california-11-29/Archive.zip",
+  },
+  {
+    name: "Display HTML (Evergreen) - Profit Payout 2027 - Missouri - 11-29",
+    dir: "/26/display-html-evergreen-profit-payout-2027-missouri-11-29/",
+    download:
+      "/26/display-html-evergreen-profit-payout-2027-missouri-11-29/Archive.zip",
+  },
+  {
     name: "Display - Mortgage Always-On Refresh (Q4 2026) - 10-18",
     dir: "/26/display-mortgage-always-on-refresh-q4-2026-10-18/",
     download:
